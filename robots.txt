@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+# experience is shown to visitors but kept out of search engines
+Disallow: /data/
+
+Sitemap: https://piotrcieslak.com/sitemap.xml

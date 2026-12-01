@@ -1,0 +1,40 @@
+[
+  {
+    "role": "Technical Consultant",
+    "company": "Responsiv Solutions Ltd, Bracknell",
+    "period": "04/2026 — present",
+    "points": [
+      "Delivered IBM Guardium Data Protection for an international bank: SOX audit policies, new appliances and S-TAP agents across the database estate",
+      "Led development of a contract management system (Vue, shadcn-vue, IBM App Connect Enterprise, Db2)",
+      "Led development of a product & pricing system with a hierarchical BOM tree (Vue/Vuetify, Java, PostgreSQL)",
+      "Consultancy, deployment, troubleshooting and optimisation of IBM Guardium for clients",
+      "Code reviews, defect resolution and continuous improvement"
+    ]
+  },
+  {
+    "role": "Graduate Software Developer",
+    "company": "Responsiv Solutions Ltd, Bracknell",
+    "period": "09/2025 — 04/2026",
+    "points": [
+      "Developed and maintained Java applications following OOP and engineering best practices",
+      "Debugged, tested and optimised Java and TypeScript applications",
+      "Wrote technical documentation, implementation guides and knowledge base articles"
+    ]
+  },
+  {
+    "role": "Programmer",
+    "company": "Upwork Freelancer, London",
+    "period": "04/2025 — 08/2025",
+    "points": [
+      "Built applications in Python, JavaScript, HTML and CSS",
+      "Developed machine learning models in Python to analyse client data and automate decisions",
+      "Implemented responsive designs and interactive front-end features"
+    ]
+  },
+  {
+    "role": "Sales Assistant / Technician",
+    "company": "Profi-Tech Sp. z o.o., Wieluń",
+    "period": "09/2019 — 06/2020",
+    "points": ["Diagnosed and resolved hardware and software issues", "Handled high-volume customer enquiries"]
+  }
+]

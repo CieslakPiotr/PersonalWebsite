@@ -3,12 +3,358 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Piotr Cieslak — Software Engineer</title>
-<meta name="description" content="Piotr Cieslak — software engineer and technical consultant in London. Java, TypeScript and IBM Guardium.">
-<link rel="icon" href="data:,">
+<title>Piotr Cieslak — Technical Consultant &amp; Software Developer | IBM Guardium, Java</title>
+<meta name="description" content="Technical Consultant and Software Developer. Web, backend and full-stack development with Java, TypeScript and Vue. IBM Guardium consulting.">
+<meta name="keywords" content="Piotr Cieslak, technical consultant, software developer, web development, backend development, frontend development, full-stack development, Java developer, Vue.js developer, TypeScript, REST API, API integration, IBM Guardium, Guardium consultant, data security, database activity monitoring, SOX compliance, IBM App Connect Enterprise, IBM MQ, PostgreSQL, IBM Db2">
+<meta name="author" content="Piotr Cieslak">
+<link rel="canonical" href="https://piotrcieslak.com/">
+<meta name="theme-color" content="#141414">
+<!-- link previews on LinkedIn, Facebook, Slack, X etc. -->
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://piotrcieslak.com/">
+<meta property="og:title" content="Piotr Cieslak — Technical Consultant & Software Developer">
+<meta property="og:description" content="Web, backend and full-stack development with Java, TypeScript and Vue. IBM Guardium Data Protection consulting.">
+<meta property="profile:first_name" content="Piotr">
+<meta property="profile:last_name" content="Cieslak">
+<meta name="twitter:card" content="summary">
+<!-- tells Google who this page is about -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Piotr Cieslak",
+  "url": "https://piotrcieslak.com/",
+  "jobTitle": ["Technical Consultant", "Software Developer"],
+  "knowsAbout": [
+    "Web development", "Backend development", "Frontend development", "Full-stack development",
+    "REST API development", "API integration", "Software development", "Technical consulting",
+    "Java", "TypeScript", "JavaScript", "Vue.js", "Vuetify", "Node.js", "Python", "Flask", "HTML", "CSS",
+    "PostgreSQL", "IBM Db2", "MySQL", "Database design",
+    "IBM Guardium Data Protection", "Data security", "Database activity monitoring",
+    "IBM App Connect Enterprise", "Linux", "RHEL"
+  ],
+  "sameAs": ["https://github.com/CieslakPiotr", "https://www.linkedin.com/in/piotrcieslak24"]
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@mdi/font@7.4.47/css/materialdesignicons.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/vuetify@3.7.0/dist/vuetify.min.css" rel="stylesheet">
+<style>
+[v-cloak]{display:none}
+:root{--kw:#b48ead;--com:#5f6b5f;--line:#242424}
+body,.v-application{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace!important;font-size:14px;line-height:1.7}
+.v-application [class*="text-"]{font-family:inherit!important}
+html{scroll-behavior:smooth}
+section{scroll-margin-top:32px;padding-bottom:64px}
+@media (max-width:959px){section{scroll-margin-top:68px}}
+.v-system-bar,.v-app-bar,.v-navigation-drawer,.v-footer{border-color:var(--line)!important}
+.dots span{display:inline-block;width:11px;height:11px;border-radius:50%;background:#2c2c2c;margin-right:6px}
+.explorer-h{font-size:11px;font-weight:600;letter-spacing:.08em;color:#8a8a8a;padding:12px 16px 4px}
+.crumb{padding:6px 20px;font-size:12px;color:#5c5c5c}
+.kw{color:var(--kw)}.com{color:var(--com);font-style:italic}
+
+/* hero */
+.hero{min-height:calc(100vh - 110px);display:flex;align-items:center;padding:24px 20px 24px 48px}
+.hero h1{font-size:clamp(36px,6.5vw,72px);font-weight:800;line-height:1.05;color:#e6e6e6;margin:14px 0}
+.hero .role{font-size:clamp(16px,2.2vw,22px);color:rgb(var(--v-theme-primary));min-height:1.7em}
+.cursor{display:inline-block;width:.55em;height:1.1em;background:rgb(var(--v-theme-primary));vertical-align:-.15em;animation:b 1s steps(1) infinite}
+@keyframes b{50%{opacity:0}}
+
+/* blocks */
+.wrap{padding:8px 20px 0 48px;max-width:1200px}
+.sec-h{font-size:22px;font-weight:800;color:#e6e6e6;margin:0 0 18px}
+.sec-h .tag{color:var(--kw);font-weight:400}
+.blk{border:1px solid var(--line);transition:border-color .2s}
+.blk:hover{border-color:#363636}
+.blk-title{font-weight:600;color:#e6e6e6;font-size:15px;line-height:1.4}
+.blk-sub{color:#8a8a8a;font-size:13px}
+.job{border-left:2px solid rgb(var(--v-theme-primary))}
+.pts{padding-left:18px;color:#b5b5b5;font-size:13px}
+.pts li{margin:4px 0}
+.status{font-size:11.5px;color:#8a8a8a;gap:18px}
+
+@media (max-width:959px){.hero,.wrap{padding-left:16px;padding-right:16px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cursor{animation:none}}
+</style>
 </head>
 <body>
-<div id="app"></div>
-<script type="module" src="/src/main.js"></script>
+<div id="app" v-cloak>
+<v-app>
+  <v-system-bar height="32" color="#0f0f0f" class="border-b">
+    <div class="dots"><span></span><span></span><span></span></div>
+    <v-spacer></v-spacer><span class="text-caption" style="color:#8a8a8a">portfolio — {{ cur.file }}</span><v-spacer></v-spacer>
+  </v-system-bar>
+
+  <v-navigation-drawer v-if="mdAndUp" rail permanent rail-width="48" color="#0f0f0f">
+    <v-list density="compact" nav bg-color="transparent">
+      <v-list-item v-for="i in ['mdi-file-multiple-outline','mdi-magnify','mdi-source-branch','mdi-play-outline']" :key="i" :prepend-icon="i" :active="i==='mdi-file-multiple-outline'"></v-list-item>
+    </v-list>
+  </v-navigation-drawer>
+
+  <v-navigation-drawer v-model="drawer" width="230" mobile-breakpoint="md" color="#171717">
+    <div class="explorer-h">EXPLORER</div>
+    <v-list density="compact" bg-color="transparent" class="py-0">
+      <v-list-subheader class="text-caption">▾ PORTFOLIO</v-list-subheader>
+      <v-list-item v-for="f in files" :key="f.id" :href="'#'+f.id" :active="active===f.id" class="pl-8" min-height="28">
+        <template #prepend><v-icon :color="fileColor" size="15" class="mr-n4">mdi-language-html5</v-icon></template>
+        <v-list-item-title class="text-body-2">{{ f.file }}</v-list-item-title>
+      </v-list-item>
+    </v-list>
+  </v-navigation-drawer>
+
+  <!-- phones only: the explorer is hidden there, so this opens it -->
+  <v-app-bar v-if="!mdAndUp" flat height="36" color="#0f0f0f" class="border-b">
+    <v-app-bar-nav-icon size="small" @click="drawer = !drawer"></v-app-bar-nav-icon>
+    <span class="text-caption"><v-icon :color="fileColor" size="14" start>mdi-language-html5</v-icon>{{ cur.file }}</span>
+  </v-app-bar>
+
+  <v-main>
+    <section v-for="f in files" :id="f.id" :key="f.id">
+      <div class="crumb">portfolio › {{ f.file }}</div>
+
+      <div v-if="f.id==='about'" class="hero">
+        <div>
+          <div class="com">// hello world, welcome to my portfolio</div>
+          <h1>{{ cv.name }}</h1>
+          <div class="role"><span class="kw">&gt;</span> {{ typed }}<span class="cursor"></span></div>
+          <div class="d-flex flex-wrap ga-2 mt-7">
+            <v-btn href="#experience">./experience</v-btn>
+            <v-btn href="#projects">./projects</v-btn>
+            <v-btn href="#contact">./contact</v-btn>
+          </div>
+          <div class="text-caption mt-10" style="color:#5c5c5c">↓ scroll to explore</div>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <h2 class="sec-h"><span class="tag">&lt;</span>{{ f.title }}<span class="tag"> /&gt;</span></h2>
+
+        <!-- about -->
+        <v-card v-if="f.id==='about'" class="blk pa-6">
+          <p class="mb-5" style="color:#c9c9c9">{{ cv.summary }}</p>
+          <div class="d-flex flex-wrap ga-2 mb-6">
+            <v-chip prepend-icon="mdi-map-marker-outline" size="small" label>{{ cv.location }}</v-chip>
+            <v-chip v-for="c in cv.aboutCerts" :key="c" prepend-icon="mdi-certificate-outline" size="small" label color="primary" variant="tonal">{{ c }}</v-chip>
+            <v-chip v-for="s in cv.topSkills" :key="s" prepend-icon="mdi-code-tags" size="small" label color="primary" variant="tonal">{{ s }}</v-chip>
+          </div>
+          <v-btn color="primary" variant="flat" href="assets/cv.pdf" download="Piotr Cieslak CV.pdf" prepend-icon="mdi-download">Download CV</v-btn>
+        </v-card>
+
+        <template v-if="f.id==='about'">
+          <h3 class="blk-title mt-8 mb-3">What I do</h3>
+          <v-row dense>
+            <v-col v-for="s in cv.services" :key="s.title" cols="12" sm="6" lg="3">
+              <v-card class="blk pa-5 h-100">
+                <v-icon color="primary" class="mb-2">{{ s.icon }}</v-icon>
+                <div class="blk-title">{{ s.title }}</div>
+                <div class="blk-sub mt-1">{{ s.text }}</div>
+              </v-card>
+            </v-col>
+          </v-row>
+        </template>
+
+        <!-- experience -->
+        <div v-if="f.id==='experience'" class="d-flex flex-column ga-4">
+          <v-card v-for="j in experience" :key="j.role + j.period" class="blk job pa-5">
+            <div class="d-flex flex-wrap justify-space-between align-start ga-2">
+              <div><div class="blk-title">{{ j.role }}</div><div class="blk-sub">{{ j.company }}</div></div>
+              <v-chip size="small" label variant="tonal">{{ j.period }}</v-chip>
+            </div>
+            <ul class="pts mt-3"><li v-for="p in j.points" :key="p">{{ p }}</li></ul>
+          </v-card>
+        </div>
+
+        <!-- skills -->
+        <v-row v-if="f.id==='skills'" dense>
+          <v-col v-for="(list, group) in cv.skills" :key="group" cols="12" sm="6" lg="4">
+            <v-card class="blk pa-5 h-100">
+              <div class="blk-title mb-3 text-capitalize">{{ group }}</div>
+              <div class="d-flex flex-wrap ga-2">
+                <v-chip v-for="s in list" :key="s" size="small" label variant="tonal" color="primary">{{ s }}</v-chip>
+              </div>
+            </v-card>
+          </v-col>
+        </v-row>
+
+        <!-- projects -->
+        <v-row v-if="f.id==='projects'" dense>
+          <v-col v-for="p in cv.projects" :key="p.name" cols="12" sm="6" lg="4">
+            <v-card class="blk h-100" :href="p.url || undefined" :target="p.url ? '_blank' : undefined">
+              <v-card-title class="blk-title pt-4">{{ p.name }} <v-icon v-if="p.url" size="14">mdi-open-in-new</v-icon></v-card-title>
+              <v-card-text class="blk-sub">{{ p.desc }}</v-card-text>
+              <v-card-actions class="px-4 pt-0 flex-wrap ga-1">
+                <v-chip v-for="t in p.tags" :key="t" size="x-small" color="primary" variant="tonal" label>#{{ t }}</v-chip>
+              </v-card-actions>
+            </v-card>
+          </v-col>
+        </v-row>
+
+        <!-- education -->
+        <v-row v-if="f.id==='education'" dense>
+          <v-col v-for="e in cv.education" :key="e.degree" cols="12" md="6">
+            <v-card class="blk pa-5 h-100">
+              <v-icon color="primary" class="mb-2">mdi-school-outline</v-icon>
+              <div class="blk-title">{{ e.degree }}</div>
+              <div class="blk-sub">{{ e.school }}<span v-if="e.period"> · {{ e.period }}</span></div>
+            </v-card>
+          </v-col>
+          <v-col cols="12">
+            <v-card class="blk pa-5">
+              <div class="blk-title mb-3">Certifications</div>
+              <div class="d-flex flex-wrap ga-2">
+                <v-chip v-for="c in cv.certifications" :key="c" prepend-icon="mdi-certificate-outline" size="small" label color="primary" variant="tonal">{{ c }}</v-chip>
+              </div>
+            </v-card>
+          </v-col>
+        </v-row>
+
+        <!-- contact -->
+        <v-card v-if="f.id==='contact'" class="blk pa-6">
+          <p class="mb-5" style="color:#c9c9c9">Open to new opportunities — feel free to reach out.</p>
+          <div class="d-flex flex-wrap ga-2">
+            <v-btn color="primary" variant="flat" :href="'mailto:' + cv.email" prepend-icon="mdi-email-outline">{{ cv.email }}</v-btn>
+            <v-btn v-for="(url, name) in cv.links" :key="name" :href="url" target="_blank" rel="noopener" :prepend-icon="linkIcons[name]" class="text-capitalize">{{ name }}</v-btn>
+          </div>
+          <div class="text-caption mt-6" style="color:#5c5c5c">© {{ year }} {{ cv.name }}</div>
+        </v-card>
+      </div>
+    </section>
+  </v-main>
+
+  <v-footer app height="24" color="#1d1d1d" class="status border-t">
+    <span style="color:rgb(var(--v-theme-primary))"><v-icon size="13">mdi-source-branch</v-icon> main</span>
+    <span v-if="mdAndUp">⊘ 0 ⚠ 0</span><v-spacer></v-spacer>
+    <span>{{ cur.file }}</span><span v-if="mdAndUp">UTF-8</span><span>HTML</span>
+  </v-footer>
+</v-app>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/vue@3.4.38/dist/vue.global.prod.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vuetify@3.7.0/dist/vuetify.min.js"></script>
+<script>
+/* ============================================================
+   EDIT YOUR CONTENT HERE — everything on the page comes from CV
+   assets/cv.pdf is what the Download CV button serves.
+   ============================================================ */
+const CV = {
+  name: "Piotr Cieslak",
+  roles: ["Technical Consultant", "Software Developer", "Java & TypeScript", "IBM Guardium"],
+  location: "London, UK",
+  summary: "Technical Consultant and Software Developer building Java and TypeScript applications and delivering IBM Guardium Data Protection solutions. Led development of a contract management platform and a product & pricing system with BOM structures. First-Class BSc (Hons) in Computing.",
+  email: "piotr.cieslak2406@gmail.com",
+  links: {
+    github: "https://github.com/CieslakPiotr",
+    linkedin: "https://www.linkedin.com/in/piotrcieslak24",
+  },
+  // experience lives in data/experience.json (blocked for search engines in robots.txt)
+  skills: {
+    languages: ["Java", "TypeScript", "JavaScript", "Python", "R", "HTML", "CSS"],
+    frameworks: ["Vue.js", "Vuetify", "shadcn-vue", "Node.js", "Flask", "REST API"],
+    IBM: ["Guardium Data Protection", "App Connect Enterprise", "IBM MQ"],
+    databases: ["PostgreSQL", "IBM Db2", "MySQL"],
+    platforms: ["GitHub", "Windows Server", "Ubuntu", "RHEL"],
+    practices: ["OOP", "SDLC"],
+  },
+  projects: [
+    { name: "Guardium for an international bank", desc: "IBM Guardium Data Protection rollout: SOX audit policies, new appliances and S-TAP agents across the bank's database estate.", tags: ["Guardium", "SOX", "security"], url: "" },
+    { name: "Contract management system", desc: "Internal platform I led — Vue front end integrated through IBM App Connect Enterprise, backed by Db2.", tags: ["Vue", "shadcn-vue", "ACE", "Db2"], url: "" },
+    { name: "Product & pricing system", desc: "Company product catalogue and pricing with a hierarchical bill of materials (BOM) tree.", tags: ["Vuetify", "Java", "PostgreSQL"], url: "" },
+  ],
+  education: [
+    { degree: "BSc (Hons) Computing — First Class", school: "University of Greenwich", period: "2025" },
+    { degree: "A-Levels (Level 3): Computing", school: "Zespół Szkół nr 2 im. Jana Długosza w Wieluniu", period: "2022" },
+  ],
+  certifications: ["IBM Guardium", "IBM App Connect Enterprise", "IBM API Connect"],
+  aboutCerts: ["IBM Guardium"],  // certifications shown in About (all of them stay in Education)
+  topSkills: ["Java", "Vue"],    // shown next to them in About
+  // "What I do" cards in About — visible text, so search engines rank you for these
+  services: [
+    { icon: "mdi-web", title: "Web development",
+      text: "Responsive front ends and full-stack web applications with Vue.js, Vuetify and TypeScript." },
+    { icon: "mdi-server-outline", title: "Backend development",
+      text: "Java and Node.js services, REST APIs and databases — PostgreSQL, IBM Db2 and MySQL." },
+    { icon: "mdi-api", title: "API & integration",
+      text: "Connecting systems with REST APIs, IBM App Connect Enterprise and IBM MQ." },
+    { icon: "mdi-shield-lock-outline", title: "IBM Guardium consulting",
+      text: "Data security and database activity monitoring: deployment, SOX audit policies and tuning." },
+  ],
+};
+/* ============================================================ */
+
+// every section is shown as an .html file in the editor
+const files = [
+  { id: "about", title: "About" },
+  { id: "experience", title: "Experience" },
+  { id: "skills", title: "Skills" },
+  { id: "projects", title: "Projects" },
+  { id: "education", title: "Education" },
+  { id: "contact", title: "Contact" },
+].map(f => ({ ...f, file: f.id + ".html" }));
+
+const vuetify = Vuetify.createVuetify({
+  theme: {
+    defaultTheme: "matte",
+    themes: { matte: { dark: true, colors: {
+      background: "#141414", surface: "#1a1a1a", primary: "#7fa7a0", secondary: "#88a9c7",
+    } } },
+  },
+  defaults: {
+    VBtn: { variant: "outlined", rounded: 0, class: "text-none", color: "#c9c9c9" },
+    VCard: { rounded: 0, flat: true, color: "surface" },
+  },
+});
+
+Vue.createApp({
+  setup() {
+    const { ref, computed, onMounted } = Vue;
+    const { mdAndUp } = Vuetify.useDisplay();
+    const active = ref("about"), drawer = ref(null), typed = ref(""), experience = ref([]);
+    const cur = computed(() => files.find(f => f.id === active.value));
+
+    onMounted(() => {
+      // loaded separately so search engines (blocked from /data/) never read it
+      fetch("data/experience.json").then(r => r.json()).then(d => experience.value = d)
+        .catch(e => console.error("Could not load experience:", e));
+
+      // in-page links scroll to their section without adding #section to the address bar
+      document.addEventListener("click", e => {
+        const a = e.target.closest('a[href^="#"]');
+        const target = a && document.querySelector(a.getAttribute("href"));
+        if (!target) return;
+        e.preventDefault();
+        target.scrollIntoView();
+      });
+      // someone arriving on an old link like /#contact: jump there, then tidy the address
+      if (location.hash) {
+        document.querySelector(location.hash)?.scrollIntoView();
+        history.replaceState(null, "", location.pathname + location.search);
+      }
+
+      // highlight the file whose section is in the middle of the screen
+      const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && (active.value = e.target.id)),
+        { rootMargin: "-45% 0px -50% 0px" });
+      document.querySelectorAll("section").forEach(s => io.observe(s));
+
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) return typed.value = CV.roles[0];
+      let r = 0, i = 0, del = false;
+      (function tick() {
+        const w = CV.roles[r];
+        typed.value = w.slice(0, i);
+        if (!del && i === w.length) { del = true; return setTimeout(tick, 1800); }
+        if (del && i === 0) { del = false; r = (r + 1) % CV.roles.length; }
+        i += del ? -1 : 1;
+        setTimeout(tick, del ? 35 : 70);
+      })();
+    });
+
+    return {
+      cv: CV, files, active, drawer, typed, mdAndUp, cur, experience,
+      fileColor: "#d0875f",
+      linkIcons: { github: "mdi-github", linkedin: "mdi-linkedin" },
+      year: new Date().getFullYear(),
+    };
+  },
+}).use(vuetify).mount("#app");
+</script>
 </body>
 </html>
